@@ -261,6 +261,7 @@ const CONTENT = {
                 {
                     name: "The Perinatal Psychiatry Access Network (PeriPAN) Texas",
                     desc: "A Texas-wide network that connects your obstetrician, pediatrician, or NICU providers directly to reproductive psychiatrists to immediately improve, guide, and fast-track your maternal mental health treatment plan.",
+                    website: "https://tcmhcc.utsystem.edu/initiatives-programs/for-clinicians/peripan/"
                 },
                 {
                     name: "Help Me Grow North Texas / MHMR Perinatal Connections",
@@ -270,6 +271,7 @@ const CONTENT = {
                 {
                     name: "Catholic Charities Fort Worth (Blessed Beginnings)",
                     desc: "Offers free parenting groups, postpartum education classes, and supportive counseling tracks.",
+                    tel: "8175340814",
                 },
                 {
                     name: "Postpartum Support International (PSI)",
@@ -937,6 +939,14 @@ export default function App() {
                                                 className="call-chip"
                                             >
                                                 📞 {prog.tel}
+                                            </a>
+                                        )}
+                                        {prog.website && (
+                                            <a
+                                                href={`${prog.website}`}
+                                                className="call-chip" target="_blank"
+                                            >
+                                                🌐 PeriPAN Website
                                             </a>
                                         )}
                                     </div>
