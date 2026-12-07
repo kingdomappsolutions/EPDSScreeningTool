@@ -14,7 +14,7 @@ const CONTENT = {
             "Your Personal Postpartum Wellness Screening & Resource Guide",
         acknowledgmentTitle: "ACKNOWLEDGMENT AND LIMITATION OF LIABILITY:",
         acknowledgmentParagraphs: [
-            "By completing this questionnaire, I understand that the Edinburgh Postnatal Depression Scale (EPDS) is a screening tool used solely to assist the NICU care team in evaluating environmental factors impacting my infant’s care plan.",
+            "By completing this questionnaire, I understand that the Edinburgh Postnatal Depression Scale (EPDS) is a screening tool used solely to assist the NICU care team in evaluating maternal health factors impacting my infant’s care plan.",
             "I explicitly acknowledge that this screening does not constitute a formal psychiatric diagnosis, clinical evaluation, or the establishment of a doctor-patient relationship between myself and Methodist Mansfield Medical Center or its NICU staff.",
             "I understand and agree that it is my sole responsibility to follow up with my primary care physician, obstetric provider, or a licensed mental health professional for formal evaluation, diagnosis, and treatment. Methodist Mansfield Medical Center and its employees assume no ongoing liability for my outpatient psychiatric or medical care.",
         ],
@@ -191,7 +191,7 @@ const CONTENT = {
                 steps: [
                     {
                         title: "Connect with Your Care Team",
-                        desc: "Reach out to your primary OB/GYN or request to speak with the NICU social worker or case manager. They can help connect you with local mental health professionals or use clinical consultation services like PeriPAN.",
+                        desc: "Reach out to your primary OB/GYN. They can help connect you with local mental health professionals or use clinical consultation services like PeriPAN.",
                     },
                     {
                         title: "Explore Local Counseling & Support",
@@ -260,7 +260,7 @@ const CONTENT = {
             programs: [
                 {
                     name: "The Perinatal Psychiatry Access Network (PeriPAN) Texas",
-                    desc: "A Texas-wide network that connects your obstetrician, pediatrician, or NICU providers directly to reproductive psychiatrists to immediately improve, guide, and fast-track your maternal mental health treatment plan. Ask your doctor to call PeriPAN for a direct resource referral.",
+                    desc: "A Texas-wide network that connects your obstetrician, pediatrician, or NICU providers directly to reproductive psychiatrists to immediately improve, guide, and fast-track your maternal mental health treatment plan.",
                 },
                 {
                     name: "Help Me Grow North Texas / MHMR Perinatal Connections",
