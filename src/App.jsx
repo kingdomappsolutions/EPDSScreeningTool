@@ -261,7 +261,8 @@ const CONTENT = {
                 {
                     name: "The Perinatal Psychiatry Access Network (PeriPAN) Texas",
                     desc: "A Texas-wide network that connects your obstetrician, pediatrician, or NICU providers directly to reproductive psychiatrists to immediately improve, guide, and fast-track your maternal mental health treatment plan.",
-                    website: "https://tcmhcc.utsystem.edu/initiatives-programs/for-clinicians/peripan/"
+                    website:
+                        "https://tcmhcc.utsystem.edu/initiatives-programs/for-clinicians/peripan/",
                 },
                 {
                     name: "Help Me Grow North Texas / MHMR Perinatal Connections",
@@ -286,7 +287,7 @@ const CONTENT = {
 
     es: {
         langLabel: "English",
-        flag: "🇺k",
+        flag: '🇺🇸',
         title: "Escala Edinburgh para la Depresión Postnatal (EPDS)",
         subtitle:
             "Guía Personal de Detección y Recursos para el Bienestar Posparto",
@@ -548,7 +549,8 @@ const CONTENT = {
                 {
                     name: "The Perinatal Psychiatry Access Network (PeriPAN) Texas",
                     desc: "Una red en todo Texas que conecta a su obstetra, pediatra o proveedores de la NICU directamente con psiquiatras reproductivos para mejorar, guiar y acelerar de inmediato su plan de tratamiento de salud mental materna. Pida a su médico que llame a PeriPAN para una referencia directa.",
-                    website: "https://tcmhcc.utsystem.edu/initiatives-programs/for-clinicians/peripan/"
+                    website:
+                        "https://tcmhcc.utsystem.edu/initiatives-programs/for-clinicians/peripan/",
                 },
                 {
                     name: "Help Me Grow North Texas / MHMR Perinatal Connections",
@@ -710,6 +712,7 @@ export default function App() {
                         >
                             {t.flag}
                         </span>
+
                         <span>{t.langLabel}</span>
                     </button>
                 </div>
@@ -945,7 +948,8 @@ export default function App() {
                                         {prog.website && (
                                             <a
                                                 href={`${prog.website}`}
-                                                className="call-chip" target="_blank"
+                                                className="call-chip"
+                                                target="_blank"
                                             >
                                                 🌐 PeriPAN Website
                                             </a>
