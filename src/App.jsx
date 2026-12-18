@@ -14,7 +14,7 @@ const CONTENT = {
             "Your Personal Postpartum Wellness Screening & Resource Guide",
         acknowledgmentTitle: "ACKNOWLEDGMENT AND LIMITATION OF LIABILITY:",
         acknowledgmentParagraphs: [
-            "By completing this questionnaire, I understand that the Edinburgh Postnatal Depression Scale (EPDS) is a screening tool used solely to assist the NICU care team in evaluating maternal health factors impacting my infant’s care plan.",
+            "By completing this questionnaire, I understand that the Edinburgh Postnatal Depression Scale (EPDS) is a screening tool used solely to assist the NICU care team in evaluating maternal health factors related to my infant's NICU stay.",
             "I explicitly acknowledge that this screening does not constitute a formal psychiatric diagnosis, clinical evaluation, or the establishment of a doctor-patient relationship between myself and Methodist Mansfield Medical Center or its NICU staff.",
             "I understand and agree that it is my sole responsibility to follow up with my primary care physician, obstetric provider, or a licensed mental health professional for formal evaluation, diagnosis, and treatment. Methodist Mansfield Medical Center and its employees assume no ongoing liability for my outpatient psychiatric or medical care.",
         ],
@@ -292,7 +292,7 @@ const CONTENT = {
             "Guía Personal de Detección y Recursos para el Bienestar Posparto",
         acknowledgmentTitle: "RECONOCIMIENTO Y LIMITACIÓN DE RESPONSABILIDAD:",
         acknowledgmentParagraphs: [
-            "Al completar este cuestionario, entiendo que la Escala de Depresión Postnatal de Edimburgo (EPDS) es una herramienta de detección utilizada únicamente para ayudar al equipo de atención de la NICU a evaluar los factores ambientales que influyen en el plan de atención de mi bebé.",
+            "Al completar este cuestionario, comprendo que la Escala de Depresión Posnatal de Edimburgo (EPDS) sirve exclusivamente como una herramienta de cribado para orientar al personal de la UCIN en la valoración de la salud de la madre en relación con el ingreso de mi hijo en la unidad.",
             "Reconozco explícitamente que esta evaluación no constituye un diagnóstico psiquiátrico formal, una evaluación clínica ni el establecimiento de una relación médico-paciente entre mi persona y Methodist Mansfield Medical Center o su personal de la NICU.",
             "Entiendo y acepto que es mi exclusiva responsabilidad hacer seguimiento con mi médico de atención primaria, mi proveedor obstétrico o un profesional de salud mental con licencia para una evaluación formal, diagnóstico y tratamiento. Methodist Mansfield Medical Center y sus empleados no asumen ninguna responsabilidad continua por mi atención psiquiátrica o médica ambulatoria.",
         ],
@@ -476,7 +476,7 @@ const CONTENT = {
                 steps: [
                     {
                         title: "Comuníquese con su Equipo de Atención",
-                        desc: "Comuníquese con su obstetra/ginecólogo (OB/GYN) o pida hablar con el trabajador social o administrador de casos de la NICU. Ellos pueden conectarle con profesionales locales de salud mental o utilizar servicios de consulta clínica como PeriPAN.",
+                        desc: "Comunícate con tu ginecólogo/obstetra de cabecera. Él o ella puede ayudarte a contactar a profesionales de la salud mental en tu zona o recurrir a servicios de consulta clínica como PeriPAN.",
                     },
                     {
                         title: "Explore Consejería y Apoyo Local",
@@ -548,6 +548,7 @@ const CONTENT = {
                 {
                     name: "The Perinatal Psychiatry Access Network (PeriPAN) Texas",
                     desc: "Una red en todo Texas que conecta a su obstetra, pediatra o proveedores de la NICU directamente con psiquiatras reproductivos para mejorar, guiar y acelerar de inmediato su plan de tratamiento de salud mental materna. Pida a su médico que llame a PeriPAN para una referencia directa.",
+                    website: "https://tcmhcc.utsystem.edu/initiatives-programs/for-clinicians/peripan/"
                 },
                 {
                     name: "Help Me Grow North Texas / MHMR Perinatal Connections",
