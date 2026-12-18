@@ -286,7 +286,7 @@ const CONTENT = {
 
     es: {
         langLabel: "English",
-        flag: "🇺🇸",
+        flag: "🇺k",
         title: "Escala Edinburgh para la Depresión Postnatal (EPDS)",
         subtitle:
             "Guía Personal de Detección y Recursos para el Bienestar Posparto",
